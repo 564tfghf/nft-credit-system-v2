@@ -1,0 +1,52 @@
+Uncaught TypeError: Cannot redefine property: ethereum
+    at Object.defineProperty (<anonymous>)
+    at r.inject (evmAsk.js:5:5093)
+    at window.addEventListener.once (evmAsk.js:5:9013)Understand this error
+inject.chrome.3e05a493.js:1 Pocket Universe: window.ethereum found, attaching
+inject.chrome.3e05a493.js:1 Pocket Universe is running!
+inject.chrome.3e05a493.js:1 Pocket Universe: window.phantom.solana found, attaching
+inject.chrome.3e05a493.js:1 Pocket Universe is running for Solana!
+inject.chrome.3e05a493.js:1 Failed to define property TypeError: Cannot redefine property: ethereum
+    at Object.defineProperty (<anonymous>)
+    at l2Cug.~utils/log (inject.chrome.3e05a493.js:1:13072)
+    at l (inject.chrome.3e05a493.js:1:705)
+    at p (inject.chrome.3e05a493.js:1:809)
+    at cowF3.~utils/log (inject.chrome.3e05a493.js:1:6273)
+    at l (inject.chrome.3e05a493.js:1:705)
+    at p (inject.chrome.3e05a493.js:1:809)
+    at bAx4k.~utils/log (inject.chrome.3e05a493.js:1:1408)
+    at l (inject.chrome.3e05a493.js:1:705)
+    at bAx4k.~utils/log (inject.chrome.3e05a493.js:1:1090)
+2inject.chrome.3e05a493.js:1 Pocket Universe is running!
+inpage.js:1 MetaMask encountered an error setting the global Ethereum provider - this is likely due to another Ethereum wallet extension also setting the global Ethereum provider: TypeError: Cannot set property ethereum of #<Window> which has only a getter
+    at a (inpage.js:1:51242)
+    at r.initializeProvider (inpage.js:1:51013)
+    at Object.<anonymous> (inpage.js:1:2308)
+    at Object.<anonymous> (inpage.js:1:6316)
+    at 2.../../shared/modules/provider-injection (inpage.js:1:6329)
+    at s (inpage.js:1:254)
+    at e (inpage.js:1:412)
+    at inpage.js:1:429
+a @ inpage.js:1Understand this error
+inject.chrome.3e05a493.js:1 Pocket Universe is running!
+client:536 WebSocket connection to 'wss://da7b27fe-d8c6-4475-8f6a-6e0e0a9b4048-00-6i424v3jhcbd.sisko.replit.dev/?token=F00sMe4zjzw-' failed: 
+setupWebSocket @ client:536Understand this error
+client:536 Uncaught (in promise) SyntaxError: Failed to construct 'WebSocket': The URL 'wss://localhost:undefined/?token=F00sMe4zjzw-' is invalid.
+    at setupWebSocket (client:536:19)
+    at fallback (client:509:16)
+    at WebSocket.<anonymous> (client:555:7)Understand this error
+inject.chrome.3e05a493.js:1 Pocket Universe is running!
+injected.js:1 Backpack couldn't override `window.ethereum`.
+vVs @ injected.js:1Understand this warning
+chunk-RPCDYKBN.js?v=82b3b6d0:21551 Download the React DevTools for a better development experience: https://reactjs.org/link/react-devtools
+inject.chrome.3e05a493.js:1 Pocket Universe is running!
+callback:1  Failed to load resource: the server responded with a status of 500 (Internal Server Error)Understand this error
+use-auth.tsx:43 Login failed: Error: 500: {"message":"Authentication failed"}
+    at throwIfResNotOk (queryClient.ts:6:11)
+    at async apiRequest (queryClient.ts:22:3)
+    at async login (use-auth.tsx:37:24)
+login @ use-auth.tsx:43Understand this error
+auth-callback.tsx:25 Login failed: Error: 500: {"message":"Authentication failed"}
+    at throwIfResNotOk (queryClient.ts:6:11)
+    at async apiRequest (queryClient.ts:22:3)
+    at async login (use-auth.tsx:37:24)

@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: nft-credit-bot
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: DISCORD_BOT_TOKEN
+        fromDatabase: DISCORD_BOT_TOKEN
+      - key: DISCORD_CLIENT_ID
+        fromDatabase: DISCORD_CLIENT_ID
+      - key: DISCORD_CLIENT_SECRET
+        fromDatabase: DISCORD_CLIENT_SECRET
+      - key: DISCORD_SERVER_ID
+        fromDatabase: DISCORD_SERVER_ID
+      - key: DATABASE_URL
+        fromDatabase: DATABASE_URL
+      - key: SESSION_SECRET
+        fromDatabase: SESSION_SECRET
+      - key: API_BASE_URL
+        value: https://nft-credit-bot.onrender.com
